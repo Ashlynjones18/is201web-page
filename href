@@ -1,0 +1,8 @@
+<!-- Link back to professional page -->
+<a href="index.html" class="anchor-link">Go to Professional Page</a>
+
+<!-- Link to game -->
+<a href="flappydunk.html" class="anchor-link">Play Flappy Dunk!</a>
+
+<!-- Link to resume -->
+<a href="resume.html" class="anchor-link">View My Resume</a>

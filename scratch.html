@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ashlyn's Fun Scratch Page</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="container">
+    <h1>Ashlyn's Scratch Page</h1>
+    <a href="#tableau-section" class="anchor-link">Jump to Tableau Graph</a>
+    <p>Welcome! Here’s a look at some of my favorite hobbies and experiences.</p>
+
+    <!-- FAMILY PHOTO -->
+    <div class="div-block image-container">
+        <img src="assets/familypic.jpeg" alt="Family Photo">
+        <div class="image-text">
+            <p>This is my family — sharing memories and adventures together is very important to me.</p>
+        </div>
+    </div>
+
+    <!-- SKIING -->
+    <div class="div-block">
+        <h2>Skiing</h2>
+        <div class="image-container">
+            <img src="assets/skiingpic.jpeg" alt="Skiing Photo">
+            <div class="image-text">
+                <p>Skiing is one of my favorite ways to enjoy the mountains and stay active. This is my dream ski destination in Japan:</p>
+                <div class="video-container">
+                    <iframe src="https://www.youtube.com/embed/q1GBvH4ah2U" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+            </div>
+        </div>
+        <ol>
+            <li>Favorite Ski Resorts
+                <ul>
+                    <li>Park City</li>
+                    <li>Snowbird</li>
+                    <li>Aspen</li>
+                </ul>
+            </li>
+        </ol>
+    </div>
+
+    <!-- HIKING -->
+    <div class="div-block">
+        <h2>Hiking</h2>
+        <div class="image-container">
+            <img src="assets/hikingpic.jpeg" alt="Hiking Photo">
+            <div class="image-text">
+                <p>Hiking lets me explore nature and discover new trails while staying active.</p>
+            </div>
+        </div>
+        <ul>
+            <li>Top Trails: Mount Timpanogos, Zion National Park, Grand Canyon Rim</li>
+        </ul>
+    </div>
+
+    <!-- TRAVEL -->
+    <div class="div-block">
+        <h2>Travel</h2>
+        <div class="image-container">
+            <img src="assets/samoapic.jpeg" alt="Samoa Travel Photo">
+            <div class="image-text">
+                <p>One of my favorite trips was going to Samoa. Traveling helps me experience new cultures and make unforgettable memories.</p>
+            </div>
+        </div>
+        <ul>
+            <li>Favorite Places: Switzerland, Samoa, Hawaii</li>
+        </ul>
+    </div>
+
+    <!-- TABLEAU -->
+    <div class="div-block" id="tableau-section">
+        <h2>Interactive Tableau Map</h2>
+        <p>This is an interactive Tableau map showing travel destinations:</p>
+        <div class='tableau-container'>
+            <div class='tableauPlaceholder' id='viz1765396208723' style='position: relative; width: 100%;'>
+                <noscript><a href='#'><img alt=' ' src='https://public.tableau.com/static/images/15/15-Travelmap/TravelMap/1_rss.png' style='border: none; width: 100%;' /></a></noscript>
+                <object class='tableauViz' style='display:none; width: 100%; height: 500px;'>
+                    <param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' />
+                    <param name='embed_code_version' value='3' />
+                    <param name='site_root' value='' />
+                    <param name='name' value='15-Travelmap/TravelMap' />
+                    <param name='tabs' value='no' />
+                    <param name='toolbar' value='yes' />
+                    <param name='static_image' value='https://public.tableau.com/static/images/15/15-Travelmap/TravelMap/1.png' />
+                    <param name='animate_transition' value='yes' />
+                    <param name='display_static_image' value='yes' />
+                    <param name='display_spinner' value='yes' />
+                    <param name='display_overlay' value='yes' />
+                    <param name='display_count' value='yes' />
+                    <param name='language' value='en-US' />
+                </object>
+            </div>
+            <script type='text/javascript'>
+                var divElement = document.getElementById('viz1765396208723');
+                var vizElement = divElement.getElementsByTagName('object')[0];
+                vizElement.style.width='100%';
+                vizElement.style.height='500px';
+                var scriptElement = document.createElement('script');
+                scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';
+                vizElement.parentNode.insertBefore(scriptElement, vizElement);
+            </script>
+        </div>
+    </div>
+
+    <!-- LINK BACK / RUBRIC BUTTONS -->
+    <div class="nav-links">
+        <a href="resume.html" class="anchor-link">Go to My Resume</a>
+        <a href="game.html" class="anchor-link">Play Flappy Dunk</a>
+        <a href="index.html" class="anchor-link">Professional Page</a>
+    </div>
+</div>
+</body>
+</html>
+
+
